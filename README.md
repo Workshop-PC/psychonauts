@@ -1,5 +1,7 @@
 # psychonauts
 
+**Work in progress.** Research towards a VR mod for Psychonauts, in its earliest stage: nothing to download or try yet.
+
 | Folder | What it holds | Who edits it |
 | --- | --- | --- |
 | `dev-archive/` | the working source and its full history: code, test logs, evidence | the working sessions (/pd, /lm, /ms) |
