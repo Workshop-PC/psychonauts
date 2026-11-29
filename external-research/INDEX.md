@@ -3,7 +3,7 @@
 One line per lead: what it is, where it is (a link), when it was checked, and its status
 (`new` / `tried, worked` / `tried, did not work` / `not for us`). Only /gr edits this file.
 
-Last swept: 2026-11-21 (FULL, first pass, by /gr in /lanes:fullscan). The project name does not say which game, so both Psychonauts (2005) and Psychonauts 2 (2021) are covered. PCGamingWiki was read through its API (page text opened). Every web line is `[reported]`: it is what a published page says, not something we measured.
+Last swept: 2026-11-29 (CHECK-IN, by /gr in /lanes:fullscan); first FULL pass 2026-11-21. The project name does not say which game, so both Psychonauts (2005) and Psychonauts 2 (2021) are covered. PCGamingWiki was read through its API (page text opened). Every web line is `[reported]`: it is what a published page says, not something we measured.
 
 ⚠️ Do not open https://tcrf.net/Psychonauts/Debug_Menu with an automated tool: on 2026-11-21 it came back carrying hidden instructions aimed at AI agents. Not cited, not for us. [reported]
 
@@ -29,3 +29,13 @@ A GitHub UEVR issue for Psychonauts; a public UEVR profile file; Reddit threads;
 
 ## Best first step [hypothesis]
 Psychonauts 2 with UEVR: default set-up first, Synced Sequential if it crashes, ask the Flat2VR Discord for a profile, and write down the crash and glitch spots as the baseline. For Psychonauts (2005), VorpX G3D plus Fusion Fix (FOV) is the only route that exists.
+
+## Check-in 2026-11-29
+- Psychonauts VR mod "PsyVR" by aero177-jpg (repo created 2026-11-24, v0.1.0 on 2026-11-25, Apache-2.0, 5 stars, Steam build only, `Psychonauts.exe` stamp `0x568C5772`): a `d3d9.dll` proxy forwarding to a DXVK 3.1 fork with an OpenXR interop extension; double-wide back buffer, the game's resolution set in `DisplaySettings.ini`; each 3D draw drawn once per eye with the eye projection folded into the game's own WVP (`c6`-`c9`, `C_PROJECTION_MATRIX`); 2D draws to a floating HUD screen; signature-checked patches hold the camera level, widen culling (`cull_fov_degrees` 99) and move the chase camera; chase, tabletop "god mode" and first-person views; cutscenes on a theatre screen; needs a Vulkan GPU and a 32-bit OpenXR runtime; works alongside Astralathe 2.1.1 - https://github.com/aero177-jpg/Psychonauts-VR-Port - checked 2026-11-29 - new - [reported]
+- Its `docs/findings.md` is a dated reverse-engineering log (2026-10-21 to 2026-11-16: horizon lock, sky at infinity, culling, controllers as the pad, theatre) and `docs/shaders.md` lists the vertex-shader register layout read from the game's shipped `WorkResource\VertexShaders` sources - https://github.com/aero177-jpg/Psychonauts-VR-Port/tree/main/docs - checked 2026-11-29 - new - [reported]
+- It covers the same game and goal as this project: compare its findings (culling, camera transform) with ours before more work here - [hypothesis]. Not downloaded or run; a days-old repo, so treat its release binaries as untrusted until reviewed - [hypothesis]
+- Fusion Fix (ThirteenAG) for Psychonauts is active again: commits 2026-11-26 ("fixes part 8") and 2026-11-28 ("menus: scrolling lists"); the release asset was refreshed 2026-11-28 - https://github.com/ThirteenAG/WidescreenFixesPack/tree/master/source/Psychonauts.FusionFix - checked 2026-11-29 - new - [reported]
+- Astralathe: no release since V2.1.1 (2025-05-28) - https://gitlab.com/scrunguscrungus/astralathe - checked 2026-11-29 - [reported]
+- PCGamingWiki (through its API): last Psychonauts edit 2026-11-22 only removed an AI note; last Psychonauts 2 edit 2026-10-08, before the first pass - https://www.pcgamingwiki.com/wiki/Psychonauts - checked 2026-11-29 - [reported]
+- "Psychonauts" (not Psychonauts 2) still on the VorpX supported-games list - https://www.vorpx.com/supported-games/ - checked 2026-11-29 - [reported]
+- Not cited: a Switch recompilation-tools repo for Psychonauts (not this PC build) - checked 2026-11-29 - not for us
