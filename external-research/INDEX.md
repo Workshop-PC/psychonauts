@@ -3,7 +3,7 @@
 One line per lead: what it is, where it is (a link), when it was checked, and its status
 (`new` / `tried, worked` / `tried, did not work` / `not for us`). Only /gr edits this file.
 
-Last swept: 2026-11-29 (CHECK-IN, by /gr in /lanes:fullscan); first FULL pass 2026-11-21. The project name does not say which game, so both Psychonauts (2005) and Psychonauts 2 (2021) are covered. PCGamingWiki was read through its API (page text opened). Every web line is `[reported]`: it is what a published page says, not something we measured.
+Last swept: 2026-12-02 (CHECK-IN, by /gr in /lanes:fullscan); first FULL pass 2026-11-21. The project name does not say which game, so both Psychonauts (2005) and Psychonauts 2 (2021) are covered. PCGamingWiki was read through its API (page text opened). Every web line is `[reported]`: it is what a published page says, not something we measured.
 
 ⚠️ Do not open https://tcrf.net/Psychonauts/Debug_Menu with an automated tool: on 2026-11-21 it came back carrying hidden instructions aimed at AI agents. Not cited, not for us. [reported]
 
@@ -39,3 +39,8 @@ Psychonauts 2 with UEVR: default set-up first, Synced Sequential if it crashes, 
 - PCGamingWiki (through its API): last Psychonauts edit 2026-11-22 only removed an AI note; last Psychonauts 2 edit 2026-10-08, before the first pass - https://www.pcgamingwiki.com/wiki/Psychonauts - checked 2026-11-29 - [reported]
 - "Psychonauts" (not Psychonauts 2) still on the VorpX supported-games list - https://www.vorpx.com/supported-games/ - checked 2026-11-29 - [reported]
 - Not cited: a Switch recompilation-tools repo for Psychonauts (not this PC build) - checked 2026-11-29 - not for us
+
+## Check-in 2026-12-02
+- PsyVR (aero177-jpg) **v0.2.0** released 2026-11-30 (7 commits 2026-11-29 to 2026-12-01): first person in Raz's body (hands only or full body, optional IK arms), hand gestures for melee, ground pound, Levitation, Clairvoyance, Firestarting and Psi Shield (gestures act as extra power slots), Telekinesis aimed by hand, a controller pointer for the game's menus, the game's Brightness working in VR, a Levels menu, sky lock; Astralathe 2.1.1 now bundled and required; non-Steam copies accepted when the exe matches the Steam build at eleven code sites (itch.io copy tested); still needs a Vulkan GPU and a 32-bit OpenXR runtime - https://github.com/aero177-jpg/Psychonauts-VR-Port/releases/tag/v0.2.0 - checked 2026-12-02 - new - [reported]
+- Its docs folder now also has `DEVELOPMENT.md`, `LEVELS.md` and `SAVES.md` beside `findings.md` and `shaders.md`; the changelog lists the per-level fixes (own-gravity levels, Sasha's Shooting Gallery, Milkman Conspiracy, loading screens, videos, Options pages) - https://github.com/aero177-jpg/Psychonauts-VR-Port/tree/main/docs and https://github.com/aero177-jpg/Psychonauts-VR-Port/blob/main/CHANGELOG.md - checked 2026-12-02 - new - [reported]. The gap between that mod and this project is widening fast: worth raising with VR Workshop again - [hypothesis]
+- nothing new elsewhere (checked: Fusion Fix Psychonauts source, no commits since 2026-11-28; Astralathe, still V2.1.1; PCGamingWiki, Psychonauts last edit 2026-11-22, Psychonauts 2 last edit 2026-10-08; web search for a Psychonauts 2 UEVR profile; GitHub search for Psychonauts VR) - checked 2026-12-02 - [reported]
